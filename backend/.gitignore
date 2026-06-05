@@ -1,0 +1,6 @@
+**pycache**/
+*.pyc
+.env
+contact_log.json
+venv/
+.venv/
